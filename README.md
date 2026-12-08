@@ -17,7 +17,7 @@ hub. Every few minutes it:
    canary, device count, the weather (Open-Meteo), WiFi signal and uptime.
 
 It is the microcontroller sibling of the
-[Raspberry Pi Zero W satellite](https://github.com/mauricio-camayo/netalertx_rpi0_satellite), which
+[Raspberry Pi Zero W satellite](https://github.com/netalertx/NetAlertX_rpi0_satellite), which
 runs a full NetAlertX instance. What this one doesn't have: a local NetAlertX
 (UI, database, history, other plugins), the known-device escalation of
 WIFICANARY findings (it needs the hub's Devices table), device names (only MAC
@@ -95,7 +95,7 @@ schedule from there.
 
 ## Related projects
 
-- [netalertx_rpi0_satellite](https://github.com/mauricio-camayo/netalertx_rpi0_satellite):
+- [NetAlertX_rpi0_satellite](https://github.com/netalertx/NetAlertX_rpi0_satellite):
   a full NetAlertX instance on a Raspberry Pi Zero W as the WiFi-side node,
   with an e-ink status screen, syncing to the same hub.
 - [NetAlertX](https://github.com/netalertx/NetAlertX): the hub both satellites
