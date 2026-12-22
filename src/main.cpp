@@ -96,8 +96,10 @@ void setup() {
   if (!configured()) return startSetupMode();
 
   displayMessage(cfg.nodeName, T().connecting);
-  WiFi.mode(WIFI_STA);
+  // Core 2.0.x applies the hostname when mode() creates the STA netif, so it
+  // has to be set first or DHCP announces the default "esp32-XXXXXX".
   WiFi.setHostname(cfg.hostname.c_str());
+  WiFi.mode(WIFI_STA);
   WiFi.setAutoReconnect(true);
   WiFi.begin(cfg.wifiSsid.c_str(), cfg.wifiPass.c_str());
   uint32_t start = millis();
